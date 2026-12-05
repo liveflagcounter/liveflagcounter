@@ -45,5 +45,5 @@
 ### Profile views
 
 <p align="center">
-  <a href="https://liveflagcounter.com/stats/YOUR-COUNTER-ID"><img src="https://liveflagcounter.com/c/YOUR-COUNTER-ID.svg" alt="Profile views of the Live Flag Counter GitHub profile"></a>
+  <a href="https://liveflagcounter.com/stats/C13Nqfnb"><img src="https://liveflagcounter.com/c/C13Nqfnb.svg" alt="Profile views of the Live Flag Counter GitHub profile"></a>
 </p>
